@@ -13,6 +13,28 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: superfly/flyctl-actions/setup-flyctl@master
-      - run: flyctl deploy --remote-only
+        with:
+          # This CLI verifies the updated Machine version even when it stays stopped.
+          version: "0.5.17"
+      - name: Deploy and verify the release
+        shell: bash
+        run: |
+          image_tag="deploy-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          flyctl deploy --remote-only --image-label "$image_tag"
+
+          # A successful deploy must install this run's image, even on a stopped Machine.
+          flyctl machines list --app port-flow --json | jq -e --arg tag "$image_tag" '
+            map(select(.config.metadata.fly_process_group == "app" and
+                       .state != "archived" and .state != "destroyed"))
+            | length > 0 and all(.[];
+                .image_ref.tag == $tag and
+                (.config.services | length > 0 and all(.[];
+                  .autostart == true and .autostop == true and .min_machines_running == 0)))
+          '
+
+          status=$(curl --fail --silent --show-error --retry 3 --max-time 15 \
+            --header 'Cache-Control: no-cache' --output /dev/null --write-out '%{http_code}' \
+            "https://samwagner.dev/?release=$image_tag")
+          test "$status" = 200
         env:
           FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
