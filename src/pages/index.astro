@@ -159,11 +159,6 @@ const blogGroups = blogs.reduce((groups, blog) => {
           </a>
         </li>
         <li>
-          <a href="https://www.ssw.com.au/people/sam-wagner/" rel="nofollow" target="_blank" title="SSW People Profile" aria-label="SSW People Profile">
-            <Icon name="simple-line-icons:people" class="ssw-people" />
-          </a>
-        </li>
-        <li>
           <a href="https://buymeacoffee.com/sambwagner" rel="nofollow" target="_blank" title="Buy Me A Coffee" aria-label="Buy Me A Coffee">
             <Icon name="simple-line-icons:cup" class="buyMeACoffee" />
           </a>
@@ -379,13 +374,13 @@ const blogGroups = blogs.reduce((groups, blog) => {
     gap: 2rem;
   }
 
-  .gitHub, .linkedIn, .rss, .ssw-people, .buyMeACoffee {
+  .gitHub, .linkedIn, .rss, .buyMeACoffee {
     font-size: 2rem;
     color: var(--accent1);
     transition: fill 0.3s ease, transform 0.3s ease;
   }
 
-  .gitHub:hover, .linkedIn:hover, .rss:hover, .ssw-people:hover, .buyMeACoffee:hover {
+  .gitHub:hover, .linkedIn:hover, .rss:hover, .buyMeACoffee:hover {
     cursor: pointer;
     color: var(--accent1-link-hover);
     transform: scale(1.2);
