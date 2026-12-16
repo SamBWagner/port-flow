@@ -35,6 +35,17 @@ export type HomeResourceEntry = {
 
 export const blogs: HomeBlogEntry[] = [
   {
+    title: "How Can My Vision Pro App Augment Reality If It Can't See It?",
+    href: "/blogs/vision-pro-camera-access",
+    ariaLabel: "Read How Can My Vision Pro App Augment Reality If It Can't See It?",
+    publishDate: "December 16th, 2026",
+    year: "2026",
+    summary: [
+      "I can put a translation on a whiteboard and have it stay there as I walk around the room. The bit I can't do is read what's written on the board.",
+      "Here's what I learnt about camera access on visionOS and what I'd love Apple to change for individual developers.",
+    ],
+  },
+  {
     title: "Learn How to Learn",
     href: "/blogs/learn-how-to-learn",
     ariaLabel: "navigate to the Learn How to Learn article",
