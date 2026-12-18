@@ -51,7 +51,7 @@ export const blogs: HomeBlogEntry[] = [
     publishDate: "December 16th, 2026",
     year: "2026",
     summary: [
-      "I can put a translation on a whiteboard and have it stay there as I walk around the room. The bit I can't do is read what's written on the board.",
+      "My Vision Pro app can put a translation on a real whiteboard and keep it there as I walk around. But without access to the camera feed, my app can’t read what’s on the board in the first place.",
       "Here's what I learnt about camera access on visionOS and what I'd love Apple to change for individual developers.",
     ],
   },
