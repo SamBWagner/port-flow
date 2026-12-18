@@ -35,6 +35,16 @@ export type HomeResourceEntry = {
 
 export const blogs: HomeBlogEntry[] = [
   {
+    title: "Commander Brackets: “Technically, It’s a Two”",
+    href: "/blogs/commander-brackets",
+    ariaLabel: "Read Commander Brackets: Technically, It’s a Two",
+    publishDate: "December 18th, 2026",
+    year: "2026",
+    summary: [
+      "A response to Gavin Verhey’s Commander Brackets update, and two questions I’d rather ask before a game.",
+    ],
+  },
+  {
     title: "How Can My Vision Pro App Augment Reality If It Can't See It?",
     href: "/blogs/vision-pro-camera-access",
     ariaLabel: "Read How Can My Vision Pro App Augment Reality If It Can't See It?",
