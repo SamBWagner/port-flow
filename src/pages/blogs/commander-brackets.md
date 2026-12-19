@@ -19,7 +19,7 @@ The cards tell me what you built the deck to do. They don’t tell me what you w
 
 ## Two questions to ask before you pick a deck
 
-### 1. What does your deck actually do?
+### What does your deck actually do?
 
 Describe the plan in a sentence or two. You can keep the exact cards and any surprises to yourself.
 
@@ -33,7 +33,7 @@ If somebody says, “I counter spells, blow up lands and try to lock down the bo
 
 I wouldn’t rule out red Voltron just because it starts swinging early. If it’s chipping away and can’t actually kill someone until turn ten, it might fit right in. If it regularly puts one person in a spot where they need removal by turn four or they’re dead to commander damage, I’d want to know that before we start. The rest of the table playing until turn ten doesn’t help the person who’s been watching since turn four.
 
-### 2. What turn are you a problem?
+### What turn are you a problem?
 
 By what turn do I need to be ready to stop you? A long turn doesn’t count, and neither does a board wipe we can all rebuild from. If you would have knocked somebody out or made the game nearly impossible to come back from, I’d count that even if somebody stopped you.
 
@@ -51,7 +51,7 @@ I’d give most ways of playing Magic a go. That doesn’t mean you have to enjo
 
 Gavin makes a fair point in the update: you can follow the Bracket 2 restrictions and still build a deck that plays like a four. I also think the Game Changers list can tell you useful things. If a deck is full of fast mana, I’d ask what it’s trying to get onto the board before the rest of us can answer it.
 
-“Technically, it’s a two” is a thought-terminating answer if it’s where we stop. Someone looking for an easier pod can lean on the checklist. Someone who genuinely thinks they’ve brought a slow deck can do exactly the same thing. Neither has had to explain what they’re trying to do, or give the rest of us a chance to say whether we want to play against it.
+“It’s a two.” “It’s about a 3.” Those answers can be thought-terminating. We’ve all said a number, so we assume we’re talking about the same kind of game and start shuffling. Nobody has to be trying to sneak a strong deck into a slower pod for that to go wrong. We still haven’t said what our decks do or found out whether that’s a game we all want to play.
 
 So when I say, “I don’t think these decks make for a good game,” the other player can hear, “You lied about your deck.” Now we’re looking up a chart to settle whether they were allowed to bring it, when what I really want to know is whether we should play that matchup again. That’s where I think the brackets make the conversation worse.
 
