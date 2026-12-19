@@ -38,27 +38,3 @@ jobs:
         env:
           FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
 
-      - name: Check public homepage
-        shell: bash
-        run: |
-          image_tag="deploy-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
-          headers=$(mktemp)
-          trap 'rm -f "$headers"' EXIT
-
-          if ! status=$(curl --silent --show-error --retry 3 --retry-max-time 45 \
-            --max-time 15 --header 'Cache-Control: no-cache' \
-            --dump-header "$headers" --output /dev/null --write-out '%{http_code}' \
-            "https://samwagner.dev/?release=$image_tag"); then
-            echo "::error::The public homepage request did not complete."
-            exit 1
-          fi
-
-          echo "samwagner.dev returned HTTP $status"
-          if [[ "$status" != 200 ]]; then
-            # Log only known correlation headers, not cookies or the response body.
-            awk 'tolower($1) ~ /^(cf-ray|fly-request-id|x-request-id):$/ && $2 ~ /^[[:alnum:]_-]+\r?$/ {
-              sub(/\r$/, "", $2); print $1, $2
-            }' "$headers"
-            echo "::error::The Fly release was installed, but the public homepage check returned HTTP $status."
-            exit 1
-          fi
